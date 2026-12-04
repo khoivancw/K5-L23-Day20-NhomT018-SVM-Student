@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>clip_052</name>
+      <size>50</size>
+      <mode>interpolation</mode>
+      <original_size>
+        <width>1280</width>
+        <height>720</height>
+      </original_size>
+      <source>clip_052.mp4</source>
+    </task>
+  </meta>
+  <track id="0" label="drivable" source="manual">
+    <polygon frame="0" outside="0" occluded="1" keyframe="1" points="550.00,718.00;645.00,560.00;680.00,415.00;735.00,415.00;840.00,560.00;1020.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="1" outside="0" occluded="1" keyframe="1" points="532.40,718.00;636.80,560.00;678.80,414.60;736.40,414.60;842.00,560.00;1017.60,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="2" outside="0" occluded="1" keyframe="1" points="514.80,718.00;628.60,560.00;677.60,414.20;737.80,414.20;844.00,560.00;1015.20,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="3" outside="0" occluded="1" keyframe="1" points="497.20,718.00;620.40,560.00;676.40,413.80;739.20,413.80;846.00,560.00;1012.80,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="4" outside="0" occluded="1" keyframe="1" points="479.60,718.00;612.20,560.00;675.20,413.40;740.60,413.40;848.00,560.00;1010.40,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="5" outside="0" occluded="1" keyframe="1" points="462.00,718.00;604.00,560.00;674.00,413.00;742.00,413.00;850.00,560.00;1008.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="6" outside="0" occluded="1" keyframe="1" points="444.40,718.00;595.80,560.00;672.80,412.60;743.40,412.60;852.00,560.00;1005.60,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="7" outside="0" occluded="1" keyframe="1" points="426.80,718.00;587.60,560.00;671.60,412.20;744.80,412.20;854.00,560.00;1003.20,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="8" outside="0" occluded="1" keyframe="1" points="409.20,718.00;579.40,560.00;670.40,411.80;746.20,411.80;856.00,560.00;1000.80,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="9" outside="0" occluded="1" keyframe="1" points="391.60,718.00;571.20,560.00;669.20,411.40;747.60,411.40;858.00,560.00;998.40,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="10" outside="0" occluded="1" keyframe="1" points="374.00,718.00;563.00,560.00;668.00,411.00;749.00,411.00;860.00,560.00;996.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="11" outside="0" occluded="1" keyframe="1" points="356.40,718.00;554.80,560.00;666.80,410.60;750.40,410.60;862.00,560.00;993.60,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="12" outside="0" occluded="1" keyframe="1" points="338.80,718.00;546.60,560.00;665.60,410.20;751.80,410.20;864.00,560.00;991.20,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="13" outside="0" occluded="1" keyframe="1" points="321.20,718.00;538.40,560.00;664.40,409.80;753.20,409.80;866.00,560.00;988.80,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="14" outside="0" occluded="1" keyframe="1" points="303.60,718.00;530.20,560.00;663.20,409.40;754.60,409.40;868.00,560.00;986.40,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="15" outside="0" occluded="1" keyframe="1" points="286.00,718.00;522.00,560.00;662.00,409.00;756.00,409.00;870.00,560.00;984.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="16" outside="0" occluded="1" keyframe="1" points="268.40,718.00;513.80,560.00;660.80,408.60;757.40,408.60;872.00,560.00;981.60,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="17" outside="0" occluded="1" keyframe="1" points="250.80,718.00;505.60,560.00;659.60,408.20;758.80,408.20;874.00,560.00;979.20,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="18" outside="0" occluded="1" keyframe="1" points="233.20,718.00;497.40,560.00;658.40,407.80;760.20,407.80;876.00,560.00;976.80,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="19" outside="0" occluded="1" keyframe="1" points="215.60,718.00;489.20,560.00;657.20,407.40;761.60,407.40;878.00,560.00;974.40,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="20" outside="0" occluded="1" keyframe="1" points="198.00,718.00;481.00,560.00;656.00,407.00;763.00,407.00;880.00,560.00;972.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="21" outside="0" occluded="1" keyframe="1" points="180.40,718.00;472.80,560.00;654.80,406.60;764.40,406.60;882.00,560.00;969.60,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="22" outside="0" occluded="1" keyframe="1" points="162.80,718.00;464.60,560.00;653.60,406.20;765.80,406.20;884.00,560.00;967.20,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="23" outside="0" occluded="1" keyframe="1" points="145.20,718.00;456.40,560.00;652.40,405.80;767.20,405.80;886.00,560.00;964.80,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="24" outside="0" occluded="1" keyframe="1" points="127.60,718.00;448.20,560.00;651.20,405.40;768.60,405.40;888.00,560.00;962.40,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="25" outside="0" occluded="1" keyframe="1" points="110.00,718.00;440.00,560.00;650.00,405.00;770.00,405.00;890.00,560.00;960.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="26" outside="0" occluded="1" keyframe="1" points="105.42,718.00;430.83,560.00;645.42,405.00;769.58,405.00;892.92,560.00;973.25,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="27" outside="0" occluded="1" keyframe="1" points="100.83,718.00;421.67,560.00;640.83,405.00;769.17,405.00;895.83,560.00;986.50,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="28" outside="0" occluded="1" keyframe="1" points="96.25,718.00;412.50,560.00;636.25,405.00;768.75,405.00;898.75,560.00;999.75,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="29" outside="0" occluded="1" keyframe="1" points="91.67,718.00;403.33,560.00;631.67,405.00;768.33,405.00;901.67,560.00;1013.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="30" outside="0" occluded="1" keyframe="1" points="87.08,718.00;394.17,560.00;627.08,405.00;767.92,405.00;904.58,560.00;1026.25,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="31" outside="0" occluded="1" keyframe="1" points="82.50,718.00;385.00,560.00;622.50,405.00;767.50,405.00;907.50,560.00;1039.50,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="32" outside="0" occluded="1" keyframe="1" points="77.92,718.00;375.83,560.00;617.92,405.00;767.08,405.00;910.42,560.00;1052.75,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="33" outside="0" occluded="1" keyframe="1" points="73.33,718.00;366.67,560.00;613.33,405.00;766.67,405.00;913.33,560.00;1066.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="34" outside="0" occluded="1" keyframe="1" points="68.75,718.00;357.50,560.00;608.75,405.00;766.25,405.00;916.25,560.00;1079.25,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="35" outside="0" occluded="1" keyframe="1" points="64.17,718.00;348.33,560.00;604.17,405.00;765.83,405.00;919.17,560.00;1092.50,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="36" outside="0" occluded="1" keyframe="1" points="59.58,718.00;339.17,560.00;599.58,405.00;765.42,405.00;922.08,560.00;1105.75,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="37" outside="0" occluded="1" keyframe="1" points="55.00,718.00;330.00,560.00;595.00,405.00;765.00,405.00;925.00,560.00;1119.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="38" outside="0" occluded="1" keyframe="1" points="50.42,718.00;320.83,560.00;590.42,405.00;764.58,405.00;927.92,560.00;1132.25,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="39" outside="0" occluded="1" keyframe="1" points="45.83,718.00;311.67,560.00;585.83,405.00;764.17,405.00;930.83,560.00;1145.50,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="40" outside="0" occluded="1" keyframe="1" points="41.25,718.00;302.50,560.00;581.25,405.00;763.75,405.00;933.75,560.00;1158.75,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="41" outside="0" occluded="1" keyframe="1" points="36.67,718.00;293.33,560.00;576.67,405.00;763.33,405.00;936.67,560.00;1172.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="42" outside="0" occluded="1" keyframe="1" points="32.08,718.00;284.17,560.00;572.08,405.00;762.92,405.00;939.58,560.00;1185.25,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="43" outside="0" occluded="1" keyframe="1" points="27.50,718.00;275.00,560.00;567.50,405.00;762.50,405.00;942.50,560.00;1198.50,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="44" outside="0" occluded="1" keyframe="1" points="22.92,718.00;265.83,560.00;562.92,405.00;762.08,405.00;945.42,560.00;1211.75,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="45" outside="0" occluded="1" keyframe="1" points="18.33,718.00;256.67,560.00;558.33,405.00;761.67,405.00;948.33,560.00;1225.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="46" outside="0" occluded="1" keyframe="1" points="13.75,718.00;247.50,560.00;553.75,405.00;761.25,405.00;951.25,560.00;1238.25,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="47" outside="0" occluded="1" keyframe="1" points="9.17,718.00;238.33,560.00;549.17,405.00;760.83,405.00;954.17,560.00;1251.50,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="48" outside="0" occluded="1" keyframe="1" points="4.58,718.00;229.17,560.00;544.58,405.00;760.42,405.00;957.08,560.00;1264.75,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polygon frame="49" outside="0" occluded="1" keyframe="1" points="0.00,718.00;220.00,560.00;540.00,405.00;760.00,405.00;960.00,560.00;1278.00,718.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </track>
+  <track id="1" label="road_curb" source="manual">
+    <polyline frame="0" outside="0" occluded="1" keyframe="1" points="595.00,460.00;620.00,444.00;645.00,428.00;665.00,415.00" z_order="0" />
+    <polyline frame="1" outside="0" occluded="1" keyframe="1" points="575.60,470.32;610.40,448.64;641.60,429.08;664.40,414.60" z_order="0" />
+    <polyline frame="2" outside="0" occluded="1" keyframe="1" points="556.20,480.64;600.80,453.28;638.20,430.16;663.80,414.20" z_order="0" />
+    <polyline frame="3" outside="0" occluded="1" keyframe="1" points="536.80,490.96;591.20,457.92;634.80,431.24;663.20,413.80" z_order="0" />
+    <polyline frame="4" outside="0" occluded="1" keyframe="1" points="517.40,501.28;581.60,462.56;631.40,432.32;662.60,413.40" z_order="0" />
+    <polyline frame="5" outside="0" occluded="1" keyframe="1" points="498.00,511.60;572.00,467.20;628.00,433.40;662.00,413.00" z_order="0" />
+    <polyline frame="6" outside="0" occluded="1" keyframe="1" points="478.60,521.92;562.40,471.84;624.60,434.48;661.40,412.60" z_order="0" />
+    <polyline frame="7" outside="0" occluded="1" keyframe="1" points="459.20,532.24;552.80,476.48;621.20,435.56;660.80,412.20" z_order="0" />
+    <polyline frame="8" outside="0" occluded="1" keyframe="1" points="439.80,542.56;543.20,481.12;617.80,436.64;660.20,411.80" z_order="0" />
+    <polyline frame="9" outside="0" occluded="1" keyframe="1" points="420.40,552.88;533.60,485.76;614.40,437.72;659.60,411.40" z_order="0" />
+    <polyline frame="10" outside="0" occluded="1" keyframe="1" points="401.00,563.20;524.00,490.40;611.00,438.80;659.00,411.00" z_order="0" />
+    <polyline frame="11" outside="0" occluded="1" keyframe="1" points="381.60,573.52;514.40,495.04;607.60,439.88;658.40,410.60" z_order="0" />
+    <polyline frame="12" outside="0" occluded="1" keyframe="1" points="362.20,583.84;504.80,499.68;604.20,440.96;657.80,410.20" z_order="0" />
+    <polyline frame="13" outside="0" occluded="1" keyframe="1" points="342.80,594.16;495.20,504.32;600.80,442.04;657.20,409.80" z_order="0" />
+    <polyline frame="14" outside="0" occluded="1" keyframe="1" points="323.40,604.48;485.60,508.96;597.40,443.12;656.60,409.40" z_order="0" />
+    <polyline frame="15" outside="0" occluded="1" keyframe="1" points="304.00,614.80;476.00,513.60;594.00,444.20;656.00,409.00" z_order="0" />
+    <polyline frame="16" outside="0" occluded="1" keyframe="1" points="284.60,625.12;466.40,518.24;590.60,445.28;655.40,408.60" z_order="0" />
+    <polyline frame="17" outside="0" occluded="1" keyframe="1" points="265.20,635.44;456.80,522.88;587.20,446.36;654.80,408.20" z_order="0" />
+    <polyline frame="18" outside="0" occluded="1" keyframe="1" points="245.80,645.76;447.20,527.52;583.80,447.44;654.20,407.80" z_order="0" />
+    <polyline frame="19" outside="0" occluded="1" keyframe="1" points="226.40,656.08;437.60,532.16;580.40,448.52;653.60,407.40" z_order="0" />
+    <polyline frame="20" outside="0" occluded="1" keyframe="1" points="207.00,666.40;428.00,536.80;577.00,449.60;653.00,407.00" z_order="0" />
+    <polyline frame="21" outside="0" occluded="1" keyframe="1" points="187.60,676.72;418.40,541.44;573.60,450.68;652.40,406.60" z_order="0" />
+    <polyline frame="22" outside="0" occluded="1" keyframe="1" points="168.20,687.04;408.80,546.08;570.20,451.76;651.80,406.20" z_order="0" />
+    <polyline frame="23" outside="0" occluded="1" keyframe="1" points="148.80,697.36;399.20,550.72;566.80,452.84;651.20,405.80" z_order="0" />
+    <polyline frame="24" outside="0" occluded="1" keyframe="1" points="129.40,707.68;389.60,555.36;563.40,453.92;650.60,405.40" z_order="0" />
+    <polyline frame="25" outside="0" occluded="1" keyframe="1" points="110.00,718.00;380.00,560.00;560.00,455.00;650.00,405.00" z_order="0" />
+    <polyline frame="26" outside="0" occluded="1" keyframe="1" points="105.42,709.75;373.33,556.25;554.17,453.96;645.42,405.00" z_order="0" />
+    <polyline frame="27" outside="0" occluded="1" keyframe="1" points="100.83,701.50;366.67,552.50;548.33,452.92;640.83,405.00" z_order="0" />
+    <polyline frame="28" outside="0" occluded="1" keyframe="1" points="96.25,693.25;360.00,548.75;542.50,451.88;636.25,405.00" z_order="0" />
+    <polyline frame="29" outside="0" occluded="1" keyframe="1" points="91.67,685.00;353.33,545.00;536.67,450.83;631.67,405.00" z_order="0" />
+    <polyline frame="30" outside="0" occluded="1" keyframe="1" points="87.08,676.75;346.67,541.25;530.83,449.79;627.08,405.00" z_order="0" />
+    <polyline frame="31" outside="0" occluded="1" keyframe="1" points="82.50,668.50;340.00,537.50;525.00,448.75;622.50,405.00" z_order="0" />
+    <polyline frame="32" outside="0" occluded="1" keyframe="1" points="77.92,660.25;333.33,533.75;519.17,447.71;617.92,405.00" z_order="0" />
+    <polyline frame="33" outside="0" occluded="1" keyframe="1" points="73.33,652.00;326.67,530.00;513.33,446.67;613.33,405.00" z_order="0" />
+    <polyline frame="34" outside="0" occluded="1" keyframe="1" points="68.75,643.75;320.00,526.25;507.50,445.62;608.75,405.00" z_order="0" />
+    <polyline frame="35" outside="0" occluded="1" keyframe="1" points="64.17,635.50;313.33,522.50;501.67,444.58;604.17,405.00" z_order="0" />
+    <polyline frame="36" outside="0" occluded="1" keyframe="1" points="59.58,627.25;306.67,518.75;495.83,443.54;599.58,405.00" z_order="0" />
+    <polyline frame="37" outside="0" occluded="1" keyframe="1" points="55.00,619.00;300.00,515.00;490.00,442.50;595.00,405.00" z_order="0" />
+    <polyline frame="38" outside="0" occluded="1" keyframe="1" points="50.42,610.75;293.33,511.25;484.17,441.46;590.42,405.00" z_order="0" />
+    <polyline frame="39" outside="0" occluded="1" keyframe="1" points="45.83,602.50;286.67,507.50;478.33,440.42;585.83,405.00" z_order="0" />
+    <polyline frame="40" outside="0" occluded="1" keyframe="1" points="41.25,594.25;280.00,503.75;472.50,439.38;581.25,405.00" z_order="0" />
+    <polyline frame="41" outside="0" occluded="1" keyframe="1" points="36.67,586.00;273.33,500.00;466.67,438.33;576.67,405.00" z_order="0" />
+    <polyline frame="42" outside="0" occluded="1" keyframe="1" points="32.08,577.75;266.67,496.25;460.83,437.29;572.08,405.00" z_order="0" />
+    <polyline frame="43" outside="0" occluded="1" keyframe="1" points="27.50,569.50;260.00,492.50;455.00,436.25;567.50,405.00" z_order="0" />
+    <polyline frame="44" outside="0" occluded="1" keyframe="1" points="22.92,561.25;253.33,488.75;449.17,435.21;562.92,405.00" z_order="0" />
+    <polyline frame="45" outside="0" occluded="1" keyframe="1" points="18.33,553.00;246.67,485.00;443.33,434.17;558.33,405.00" z_order="0" />
+    <polyline frame="46" outside="0" occluded="1" keyframe="1" points="13.75,544.75;240.00,481.25;437.50,433.12;553.75,405.00" z_order="0" />
+    <polyline frame="47" outside="0" occluded="1" keyframe="1" points="9.17,536.50;233.33,477.50;431.67,432.08;549.17,405.00" z_order="0" />
+    <polyline frame="48" outside="0" occluded="1" keyframe="1" points="4.58,528.25;226.67,473.75;425.83,431.04;544.58,405.00" z_order="0" />
+    <polyline frame="49" outside="0" occluded="1" keyframe="1" points="0.00,520.00;220.00,470.00;420.00,430.00;540.00,405.00" z_order="0" />
+  </track>
+  <track id="2" label="road_curb" source="manual">
+    <polyline frame="0" outside="0" occluded="1" keyframe="1" points="1020.00,718.00;840.00,560.00;775.00,465.00;735.00,415.00" z_order="0" />
+    <polyline frame="1" outside="0" occluded="1" keyframe="1" points="1017.60,718.00;842.00,560.00;776.80,464.60;736.40,414.60" z_order="0" />
+    <polyline frame="2" outside="0" occluded="1" keyframe="1" points="1015.20,718.00;844.00,560.00;778.60,464.20;737.80,414.20" z_order="0" />
+    <polyline frame="3" outside="0" occluded="1" keyframe="1" points="1012.80,718.00;846.00,560.00;780.40,463.80;739.20,413.80" z_order="0" />
+    <polyline frame="4" outside="0" occluded="1" keyframe="1" points="1010.40,718.00;848.00,560.00;782.20,463.40;740.60,413.40" z_order="0" />
+    <polyline frame="5" outside="0" occluded="1" keyframe="1" points="1008.00,718.00;850.00,560.00;784.00,463.00;742.00,413.00" z_order="0" />
+    <polyline frame="6" outside="0" occluded="1" keyframe="1" points="1005.60,718.00;852.00,560.00;785.80,462.60;743.40,412.60" z_order="0" />
+    <polyline frame="7" outside="0" occluded="1" keyframe="1" points="1003.20,718.00;854.00,560.00;787.60,462.20;744.80,412.20" z_order="0" />
+    <polyline frame="8" outside="0" occluded="1" keyframe="1" points="1000.80,718.00;856.00,560.00;789.40,461.80;746.20,411.80" z_order="0" />
+    <polyline frame="9" outside="0" occluded="1" keyframe="1" points="998.40,718.00;858.00,560.00;791.20,461.40;747.60,411.40" z_order="0" />
+    <polyline frame="10" outside="0" occluded="1" keyframe="1" points="996.00,718.00;860.00,560.00;793.00,461.00;749.00,411.00" z_order="0" />
+    <polyline frame="11" outside="0" occluded="1" keyframe="1" points="993.60,718.00;862.00,560.00;794.80,460.60;750.40,410.60" z_order="0" />
+    <polyline frame="12" outside="0" occluded="1" keyframe="1" points="991.20,718.00;864.00,560.00;796.60,460.20;751.80,410.20" z_order="0" />
+    <polyline frame="13" outside="0" occluded="1" keyframe="1" points="988.80,718.00;866.00,560.00;798.40,459.80;753.20,409.80" z_order="0" />
+    <polyline frame="14" outside="0" occluded="1" keyframe="1" points="986.40,718.00;868.00,560.00;800.20,459.40;754.60,409.40" z_order="0" />
+    <polyline frame="15" outside="0" occluded="1" keyframe="1" points="984.00,718.00;870.00,560.00;802.00,459.00;756.00,409.00" z_order="0" />
+    <polyline frame="16" outside="0" occluded="1" keyframe="1" points="981.60,718.00;872.00,560.00;803.80,458.60;757.40,408.60" z_order="0" />
+    <polyline frame="17" outside="0" occluded="1" keyframe="1" points="979.20,718.00;874.00,560.00;805.60,458.20;758.80,408.20" z_order="0" />
+    <polyline frame="18" outside="0" occluded="1" keyframe="1" points="976.80,718.00;876.00,560.00;807.40,457.80;760.20,407.80" z_order="0" />
+    <polyline frame="19" outside="0" occluded="1" keyframe="1" points="974.40,718.00;878.00,560.00;809.20,457.40;761.60,407.40" z_order="0" />
+    <polyline frame="20" outside="0" occluded="1" keyframe="1" points="972.00,718.00;880.00,560.00;811.00,457.00;763.00,407.00" z_order="0" />
+    <polyline frame="21" outside="0" occluded="1" keyframe="1" points="969.60,718.00;882.00,560.00;812.80,456.60;764.40,406.60" z_order="0" />
+    <polyline frame="22" outside="0" occluded="1" keyframe="1" points="967.20,718.00;884.00,560.00;814.60,456.20;765.80,406.20" z_order="0" />
+    <polyline frame="23" outside="0" occluded="1" keyframe="1" points="964.80,718.00;886.00,560.00;816.40,455.80;767.20,405.80" z_order="0" />
+    <polyline frame="24" outside="0" occluded="1" keyframe="1" points="962.40,718.00;888.00,560.00;818.20,455.40;768.60,405.40" z_order="0" />
+    <polyline frame="25" outside="0" occluded="1" keyframe="1" points="960.00,718.00;890.00,560.00;820.00,455.00;770.00,405.00" z_order="0" />
+    <polyline frame="26" outside="0" occluded="1" keyframe="1" points="973.25,711.42;895.00,558.33;821.67,454.79;769.58,405.00" z_order="0" />
+    <polyline frame="27" outside="0" occluded="1" keyframe="1" points="986.50,704.83;900.00,556.67;823.33,454.58;769.17,405.00" z_order="0" />
+    <polyline frame="28" outside="0" occluded="1" keyframe="1" points="999.75,698.25;905.00,555.00;825.00,454.38;768.75,405.00" z_order="0" />
+    <polyline frame="29" outside="0" occluded="1" keyframe="1" points="1013.00,691.67;910.00,553.33;826.67,454.17;768.33,405.00" z_order="0" />
+    <polyline frame="30" outside="0" occluded="1" keyframe="1" points="1026.25,685.08;915.00,551.67;828.33,453.96;767.92,405.00" z_order="0" />
+    <polyline frame="31" outside="0" occluded="1" keyframe="1" points="1039.50,678.50;920.00,550.00;830.00,453.75;767.50,405.00" z_order="0" />
+    <polyline frame="32" outside="0" occluded="1" keyframe="1" points="1052.75,671.92;925.00,548.33;831.67,453.54;767.08,405.00" z_order="0" />
+    <polyline frame="33" outside="0" occluded="1" keyframe="1" points="1066.00,665.33;930.00,546.67;833.33,453.33;766.67,405.00" z_order="0" />
+    <polyline frame="34" outside="0" occluded="1" keyframe="1" points="1079.25,658.75;935.00,545.00;835.00,453.12;766.25,405.00" z_order="0" />
+    <polyline frame="35" outside="0" occluded="0" keyframe="1" points="1092.50,652.17;940.00,543.33;836.67,452.92;765.83,405.00" z_order="0" />
+    <polyline frame="36" outside="0" occluded="0" keyframe="1" points="1105.75,645.58;945.00,541.67;838.33,452.71;765.42,405.00" z_order="0" />
+    <polyline frame="37" outside="0" occluded="0" keyframe="1" points="1119.00,639.00;950.00,540.00;840.00,452.50;765.00,405.00" z_order="0" />
+    <polyline frame="38" outside="0" occluded="0" keyframe="1" points="1132.25,632.42;955.00,538.33;841.67,452.29;764.58,405.00" z_order="0" />
+    <polyline frame="39" outside="0" occluded="0" keyframe="1" points="1145.50,625.83;960.00,536.67;843.33,452.08;764.17,405.00" z_order="0" />
+    <polyline frame="40" outside="0" occluded="0" keyframe="1" points="1158.75,619.25;965.00,535.00;845.00,451.88;763.75,405.00" z_order="0" />
+    <polyline frame="41" outside="0" occluded="0" keyframe="1" points="1172.00,612.67;970.00,533.33;846.67,451.67;763.33,405.00" z_order="0" />
+    <polyline frame="42" outside="0" occluded="0" keyframe="1" points="1185.25,606.08;975.00,531.67;848.33,451.46;762.92,405.00" z_order="0" />
+    <polyline frame="43" outside="0" occluded="0" keyframe="1" points="1198.50,599.50;980.00,530.00;850.00,451.25;762.50,405.00" z_order="0" />
+    <polyline frame="44" outside="0" occluded="0" keyframe="1" points="1211.75,592.92;985.00,528.33;851.67,451.04;762.08,405.00" z_order="0" />
+    <polyline frame="45" outside="0" occluded="0" keyframe="1" points="1225.00,586.33;990.00,526.67;853.33,450.83;761.67,405.00" z_order="0" />
+    <polyline frame="46" outside="0" occluded="0" keyframe="1" points="1238.25,579.75;995.00,525.00;855.00,450.62;761.25,405.00" z_order="0" />
+    <polyline frame="47" outside="0" occluded="0" keyframe="1" points="1251.50,573.17;1000.00,523.33;856.67,450.42;760.83,405.00" z_order="0" />
+    <polyline frame="48" outside="0" occluded="0" keyframe="1" points="1264.75,566.58;1005.00,521.67;858.33,450.21;760.42,405.00" z_order="0" />
+    <polyline frame="49" outside="0" occluded="0" keyframe="1" points="1278.00,560.00;1010.00,520.00;860.00,450.00;760.00,405.00" z_order="0" />
+  </track>
+</annotations>
