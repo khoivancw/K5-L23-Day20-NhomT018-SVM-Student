@@ -30,11 +30,34 @@ Mỗi người chạy CVAT trên máy mình (`http://localhost:8080`), tự tạ
 
 **Chỉ tạo task sau khi buổi lab bắt đầu** (thời gian tạo task nằm trong XML và bị kiểm).
 
-1. `git pull` để lấy bảng phân clip mới nhất. Tải 2 clip của mình vào `data/clips/` (không commit video).
-2. Trong CVAT: tạo project, vào **Project → Labels → Raw**, dán nội dung [cvat/labels.json](cvat/labels.json).
-3. Tạo một task video cho mỗi clip, **tên task đúng mã clip** (ví dụ `clip_421`), giữ nguyên tên tệp video. Gán bằng **Track mode**, đủ 50 frame.
-4. Export: **Actions → Export task dataset → CVAT for video 1.1**, tắt **Save images**. Giải nén, lấy `annotations.xml`, đổi tên theo mẫu `T018_<clip>_<bí danh>.xml`.
-5. Chép XML vào đúng thư mục, làm sạch metadata theo [SUBMISSION.md](SUBMISSION.md#3-kiểm-trước-khi-nộp), rồi commit và push.
+### Lấy code và tạo task trên Windows
+
+Nếu đã clone, mở PowerShell trong thư mục repo rồi chạy:
+
+```powershell
+git pull --ff-only origin main
+$env:PYTHONIOENCODING = 'utf-8'
+py check_setup.py
+New-Item -ItemType Directory -Force -Path data/clips | Out-Null
+```
+
+Lần đầu, chạy `git clone https://github.com/khoivancw/K5-L23-Day20-NhomT018-SVM-Student.git` và `cd K5-L23-Day20-NhomT018-SVM-Student` trước các lệnh trên.
+
+Chép đúng hai video được giao vào `data/clips/`, giữ nguyên tên file. Nhóm gửi video qua kênh nội bộ. Khi đã xác nhận phân clip theo `submission/session.md`, chọn lệnh của mình bên dưới nếu bảng tạm khớp. Nếu mã clip thay đổi, dùng mã trong bảng đã chốt.
+
+| Thành viên | Lệnh tạo task trên CVAT của mình |
+| --- | --- |
+| Khởi | `py scripts/create_tasks.py --clips clip_086 clip_024` |
+| Mạnh | `py scripts/create_tasks.py --clips clip_086 clip_421` |
+| Nam | `py scripts/create_tasks.py --clips clip_052 clip_354` |
+| Vinh | `py scripts/create_tasks.py --clips clip_084 clip_174` |
+
+Script hỏi username và mật khẩu CVAT local rồi in link task. Trước khi gán bằng **Track mode**, mở từng task và kiểm đủ **50 frame**.
+
+### Xuất và nộp nhãn
+
+1. Trong CVAT chọn **Actions → Export task dataset → CVAT for video 1.1**, tắt **Save images**. Giải nén, lấy `annotations.xml`, đổi tên theo bảng dưới.
+2. Chép XML vào đúng thư mục, làm sạch metadata theo [SUBMISSION.md](SUBMISSION.md#3-kiểm-trước-khi-nộp), rồi commit và push.
 
 | Thành viên | Bí danh | Tên file export |
 |---|---|---|
