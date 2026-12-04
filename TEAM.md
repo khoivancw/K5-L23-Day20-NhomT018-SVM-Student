@@ -24,13 +24,29 @@ Phân tạm theo mã phiên `D20-AI20k` (tag `b89154a4`) trên 30 clip trong `cl
 
 A và B gán `clip_086` **độc lập** trên hai task riêng, không xem bài nhau trước khi xuất v0. Stretch (không tính điểm): `clip_152`, `clip_158`.
 
-## Nhận job trên CVAT
+## Làm việc trên CVAT local của từng người
 
-Nhóm dùng chung một máy chủ CVAT local. Mỗi người đăng nhập tài khoản riêng bằng MSSV. Sau khi người quản lý gán job, chạy lệnh dưới với địa chỉ CVAT local mà mọi thành viên mở được (`localhost` chỉ dùng trên máy chủ; máy khác dùng IP LAN của máy chủ, ví dụ `http://<IP_MAY_CHU>:8080`). Lệnh hỏi MSSV và mật khẩu rồi in liên kết tới các job của tài khoản đó. Có thể thêm `--project-id` để lọc một project.
+Mỗi người chạy CVAT trên máy mình (`http://localhost:8080`), tự tạo task cho 2 clip của mình và gán nhãn. Không dùng chung server, không cần `scripts/my_jobs.py`. Bài nộp chỉ cần XML export đẩy lên repo.
 
-```powershell
-git pull
-py scripts/my_jobs.py --url "http://<IP_MAY_CHU>:8080"
-```
+**Chỉ tạo task sau khi buổi lab bắt đầu** (thời gian tạo task nằm trong XML và bị kiểm).
 
-Không ghi MSSV hay mật khẩu vào repo. Nếu lớp yêu cầu đối chiếu MSSV, điền thông tin đó qua kênh nộp của lớp.
+1. `git pull` để lấy bảng phân clip mới nhất. Tải 2 clip của mình vào `data/clips/` (không commit video).
+2. Trong CVAT: tạo project, vào **Project → Labels → Raw**, dán nội dung [cvat/labels.json](cvat/labels.json).
+3. Tạo một task video cho mỗi clip, **tên task đúng mã clip** (ví dụ `clip_421`), giữ nguyên tên tệp video. Gán bằng **Track mode**, đủ 50 frame.
+4. Export: **Actions → Export task dataset → CVAT for video 1.1**, tắt **Save images**. Giải nén, lấy `annotations.xml`, đổi tên theo mẫu `T018_<clip>_<bí danh>.xml`.
+5. Chép XML vào đúng thư mục, làm sạch metadata theo [SUBMISSION.md](SUBMISSION.md#3-kiểm-trước-khi-nộp), rồi commit và push.
+
+| Thành viên | Bí danh | Tên file export |
+|---|---|---|
+| Khởi | `khoi` | `T018_clip_086_khoi.xml`, `T018_clip_024_khoi.xml` |
+| Mạnh | `manh` | `T018_clip_086_manh.xml`, `T018_clip_421_manh.xml` |
+| Nam | `nam` | `T018_clip_052_nam.xml`, `T018_clip_354_nam.xml` |
+| Vinh | `vinh` | `T018_clip_084_vinh.xml`, `T018_clip_174_vinh.xml` |
+
+Thư mục nộp:
+
+- `submission/cvat_export/v0/`: Khởi và Mạnh đẩy bản độc lập của `clip_086` ngay sau Round 1, **trước** khi trao đổi ở Task 5.
+- `submission/cvat_export/v1/`: mọi người đẩy bản cuối của từng clip (đủ 50 frame). Khởi và Mạnh đẩy bản v1 độc lập của `clip_086` trước khi phân xử.
+- Team-gold: Nam tạo task mới `clip_086` trên CVAT của mình, **Actions → Upload annotations** (CVAT for video 1.1) với một XML v1, phân xử với bản còn lại, export thành `T018_clip_086_team-gold.xml` vào `v1/`.
+
+Giữ cùng bí danh ở v0 và v1. Không ghi MSSV hay mật khẩu vào repo. Nếu lớp yêu cầu đối chiếu MSSV, điền thông tin đó qua kênh nộp của lớp.
