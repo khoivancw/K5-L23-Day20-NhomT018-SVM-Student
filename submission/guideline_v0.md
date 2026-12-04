@@ -1,6 +1,6 @@
 # Guideline v0 · T018 · Road v2.0
 
-**Bản dự thảo Task 1.** Chọn lớp và ví dụ từ bốn clip YouTube đang có. Cần rà lại khi có danh sách clip chính thức. Dùng cùng bộ lớp ở hai vòng. Gán phần tử đường, bỏ xe, người và biển quảng cáo. Trong tài liệu này, `f00` là frame đầu của CVAT, tương ứng JPG `001`.
+Nhóm dùng cùng 5 lớp ở cả 2 vòng. Trên CVAT, chọn **Track** và rà từ `f00` đến `f49`. Phạm vi chỉ gồm phần tử đường. Với 2 clip của annotator B, metadata ghi `lane` cho `clip_086` (ban đêm) và `traffic_sign` cho `clip_421` (ban ngày, trên cầu). Xác định từng đối tượng và thuộc tính từ hình ảnh thực tế.
 
 ## 1. Năm lớp ưu tiên
 
@@ -27,5 +27,7 @@
 - `clip_024 f16` · Vạch giữa mờ đến đâu thì dừng polyline? `R-TRK-1`.
 - `clip_052 f16` · Xe che mép đường. Phần nhìn thấy đã đủ để nối track chưa? `R-TRK-2`.
 - `clip_084 f33` · Đèn xanh lóa. Cần xác định phần vỏ và màu ở frame liền kề. `R-LIGHT-1`.
+
+Khi gặp ca tương tự ở 2 clip của B, ghi clip, frame và Rule ID vào `edge_cases.csv`. Ví dụ, ở `clip_086`, dùng `R-TRK-1` khi phân vân hai đoạn sơn có thuộc cùng một vạch. Ở `clip_421`, dùng `R-TRK-4` khi cần phân biệt hai tấm biển gần nhau.
 
 **Đối chiếu** · [Mẫu Task 1](../templates/guideline_v0.md) · [Schema Road v2.0](../svmlab/taxonomy.py) · [Quy trình lab](../lab/AGENTS.md)
