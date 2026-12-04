@@ -1,0 +1,6 @@
+﻿ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-T018-01,clip_086,12,Lane #0: màu sơn dưới ánh sáng ban đêm; hai bản v0 khác cách đặt color.,Đối chiếu nhiều frame; dùng màu sơn ổn định thay vì màu quầng sáng.,B,R-TRK-1,CR-T018-01,da_xu_ly_trong_tinh_huong_tai_dung
+EC-T018-02,clip_086,30,Road_curb #3 thiếu f30–39 trong v0 tái dựng và f30–35 trong bản Khởi v1.,Giữ đoạn này ở bản tham chiếu; nêu phần thiếu còn lại ở v1.,B,R-TRK-2,CR-T018-02,da_phan_xu_trong_ban_tham_chieu
+EC-T018-03,clip_024,33,"Lane #3 dịch 14,4 px từ f32 sang f33 theo check_tracks.",Ghi QCV-23 mức nhẹ ở mẫu QC; không đổi ID vì hình học dịch.,A,R-TRK-2,,ghi_nhan_loi_nhe
+EC-T018-04,clip_084,3,Traffic_light #10 có các đoạn color ngắn tại f03–05 theo check_tracks.,Dùng frame đầu nhìn rõ; unknown khi không đọc được màu; không trì hoãn mọi đổi màu 3 frame.,C,R-LIGHT-1,CR-T018-03,giu_quy_tac_hien_tai
+EC-T018-05,clip_024,0,Biển phụ #5 tồn tại f00–08 trong bản sửa nhưng thiếu trong pre-label tái dựng.,"Tạo track #5 riêng, group supplementary; không gộp với biển chính #4.",A,R-TRK-4,,da_bo_sung_missed

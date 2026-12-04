@@ -133,7 +133,11 @@ other</values>
           </attributes>
         </label>
       </labels>
-    </job>
+    <original_size>
+      <width>1280</width>
+      <height>720</height>
+    </original_size>
+  </job>
     <dumped>2026-12-04 09:42:48.720053+00:00</dumped>
     <original_size>
       <width>1280</width>

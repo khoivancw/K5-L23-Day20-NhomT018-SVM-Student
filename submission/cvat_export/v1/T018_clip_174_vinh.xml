@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <annotations>
   <version>1.1</version>
   <meta>
@@ -7,26 +7,19 @@
       <size>50</size>
       <mode>interpolation</mode>
       <overlap>0</overlap>
-      <bugtracker></bugtracker>
       <created>2026-12-04 08:49:15.687768+00:00</created>
       <updated>2026-12-04 10:18:20.882124+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>49</stop_frame>
-      <frame_filter></frame_filter>
+      <frame_filter />
       <segments>
         <segment>
           <id>39</id>
           <start>0</start>
           <stop>49</stop>
-          <url>http://localhost:8080/api/jobs/39/dataset/export/api/jobs/39</url>
-        </segment>
+          </segment>
       </segments>
-      <owner>
-        <username>tienvinh</username>
-        <email>vinhtbtb01@gmail.com</email>
-      </owner>
-      <assignee></assignee>
       <labels>
         <label>
           <name>lane</name>
@@ -181,7 +174,11 @@ other</values>
           </attributes>
         </label>
       </labels>
-    </job>
+    <original_size>
+      <width>1280</width>
+      <height>720</height>
+    </original_size>
+  </job>
     <dumped>2026-12-04 10:20:16.832318+00:00</dumped>
     <original_size>
       <width>1280</width>
